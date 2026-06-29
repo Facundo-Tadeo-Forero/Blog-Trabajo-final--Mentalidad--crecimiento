@@ -5,7 +5,7 @@ Mi primer gran desafío en análisis de datos: Cuando tenemos exceso de herramie
 
 **Contexto**
 
-Cuando empecé a dar mis primeros pasos en análisis de datos, mi mayor preocupación era técnica: aprender la sintaxis de SQL, entender JOIN, dominar GROUP BY, escribir subconsultas. Pasé semanas practicando ejercicios, resolviendo katas, mirando tutoriales. Me sentía cómodo con el lenguaje.
+Cuando empecé a dar mis primeros pasos en análisis de datos, mi mayor preocupación era técnica: aprender la sintaxis de SQL, entender JOIN, dominar GROUP BY, escribir subconsultas. Pasé semanas practicando ejercicios, resolviendo interrogantes desde los datos, mirando tutoriales. No lograba sentirme del todo comodo con el lenguaje pero sentia una satisfaccion enorme al resolver los inconvenientes que se me iban presentando a lo largo del camino. 
 
 El problema apareció cuando dejé los ejercicios guiados y me enfrenté a una base de datos real, sin consigna, sin un enunciado que me dijera "calculá el promedio de X agrupado por Y". Tenía varias tablas relacionadas entre sí, con información real, y la indicación era simplemente: "analizá esto y contanos qué encontrás".
 
