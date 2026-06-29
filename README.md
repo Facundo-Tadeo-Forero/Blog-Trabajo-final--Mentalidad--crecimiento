@@ -1,7 +1,7 @@
 # Blog-Trabajo-final--Mentalidad--crecimiento
 Este repositorio se realizó como trabajo final desarrollado para una materia llamada Mentalidad de Crecimiento y Comunicacion en Entornos Digitales.
 
-Mi primer gran desafío en análisis de datos: cuando tenía las herramientas pero no las preguntas
+Mi primer gran desafío en análisis de datos: Cuando tenemos exceso de herramientas pero limitacion en las preguntas
 
 **Contexto**
 
